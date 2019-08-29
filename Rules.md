@@ -1,6 +1,6 @@
 # Secret Agent Rules
 
-[Alternate "advanced" rules](Advanced Rules) are available as well.
+[[Alternate "advanced" rules|Advanced Rules]] are available as well.
 
 *Undercover agents match wits in a race for the top-secret file.*
 
